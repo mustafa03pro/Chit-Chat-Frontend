@@ -1,0 +1,46 @@
+#main{
+    height: 100vh;
+    width: 100vw;
+    background-image: url("/images/bg.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#card{
+    height: 300px;
+    width: 350px;
+    background-color: rgba(255, 255, 255, 0.541);
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+    align-items: center;
+    justify-content: center;
+    color: black;
+    border-radius: 20px;
+    font-family: sans-serif;
+
+}
+#card>button{
+    height: 40px;
+    width: fit-content;
+    padding:10px;
+    border-radius: 10px;
+    font-size: 18px;
+    background-color: rgba(255, 255, 255, 0.534);
+    color: rgba(0, 0, 0, 0.447);
+    font-weight: 600;
+    border:none;
+    cursor: pointer;
+
+}
+
+#card>Link{
+    color: white;
+}
+
+a:-webkit-any-link {
+    color: white;
+}
